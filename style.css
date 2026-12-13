@@ -24,6 +24,7 @@ nav .btn{margin:0;padding:9px 16px;font-size:14px;color:#fff}
 .sample h3{font-size:20px;margin:6px 0 12px}
 .sample dl{display:grid;grid-template-columns:auto 1fr;gap:6px 14px;margin:0;font-size:15px}.sample dt{color:var(--muted)}.sample dd{margin:0;font-weight:500}
 .pill{display:inline-block;background:var(--gold-soft);color:#7A5B00;font-size:12px;font-weight:600;padding:2px 10px;border-radius:999px}
+.pill.ok{background:var(--sage);color:var(--pine);border:1px solid #C9DDD1}.pill.ok::before{content:"\2713";margin-right:5px;font-weight:700}
 section{padding:72px 0;border-bottom:1px solid var(--line)}section.tint{background:var(--white)}
 h2{font-size:32px;margin:0 0 14px}.lead{font-size:18px;color:var(--muted);max-width:680px;margin:0 0 32px}
 .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:20px}
