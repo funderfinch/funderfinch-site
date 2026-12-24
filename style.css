@@ -21,6 +21,7 @@ nav .btn{margin:0;padding:9px 16px;font-size:14px;color:#fff}
 .btn.alt{background:transparent;color:var(--pine)}.btn.alt:hover{background:var(--white)}
 .sample{background:var(--white);border:1px solid var(--line);border-radius:16px;padding:22px 24px;box-shadow:0 12px 32px rgba(27,43,52,.08)}
 .sample .tag{font-size:12px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+.hero .sample .note{font-size:14px;margin:14px 0 0}
 .sample h3{font-size:20px;margin:6px 0 12px}
 .sample dl{display:grid;grid-template-columns:auto 1fr;gap:6px 14px;margin:0;font-size:15px}.sample dt{color:var(--muted)}.sample dd{margin:0;font-weight:500}
 .pill{display:inline-block;background:var(--gold-soft);color:#7A5B00;font-size:12px;font-weight:600;padding:2px 10px;border-radius:999px}
