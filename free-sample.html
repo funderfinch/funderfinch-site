@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="icon" href="assets/mark.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="assets/mark-180.png"><meta name="theme-color" content="#1F5C45"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Lora:wght@500;600&display=swap" rel="stylesheet"><link rel="stylesheet" href="style.css?v=20261224b">
+<title>Free 3-funder sample | FunderFinch</title>
+<meta name="description" content="Tell us about your nonprofit and we will email you three funders that fit, free. No card and no call."><link rel="canonical" href="https://funderfinch.com/free-sample.html"><meta property="og:type" content="website"><meta property="og:site_name" content="FunderFinch"><meta property="og:title" content="Free 3-funder sample | FunderFinch"><meta property="og:description" content="Tell us about your nonprofit and we will email you three funders that fit, free. No card and no call."><meta property="og:url" content="https://funderfinch.com/free-sample.html"><meta property="og:image" content="https://funderfinch.com/assets/icon-512.png"><meta name="twitter:card" content="summary">
+</head><body>
+<header><div class="wrap"><a class="logo" href="/"><img src="assets/mark.svg" alt=""><span class="wm">Funder<b>Finch</b></span></a><nav><a href="/#how">How it works</a><a href="/#pricing">Pricing</a><a href="/#faq">FAQ</a><a class="btn" href="free-sample.html">Free sample</a></nav></div></header>
+<section><div class="wrap legal"><h1>Get three funders that fit, free</h1>
+<p class="lead">Answer four questions. We'll research your organization and reply by email with three real funders, why each one fits, and how to apply. No card, no call and no obligation.</p>
+<form id="f" class="form">
+<label for="org">Organization name</label><input id="org" name="org" autocomplete="organization" required>
+<label for="web">Website <span>(optional)</span></label><input id="web" name="web" inputmode="url" autocomplete="url">
+<label for="loc">City or county, and state</label><input id="loc" name="loc" required>
+<label for="need">What do you need funded, and roughly how much?</label><textarea id="need" name="need" rows="4" required></textarea>
+<button class="btn" type="submit">Write my request</button>
+</form>
+<div id="out" class="out" hidden tabindex="-1"><h2>One last step: send it</h2>
+<p>Your request is written. Choose how you send email, then press send. We'll reply to the address you send it from.</p>
+<p><a class="btn" id="gmail" target="_blank" rel="noopener">Open in Gmail</a><a class="btn alt" id="outlook" target="_blank" rel="noopener">Open in Outlook</a><a class="btn alt" id="app">Open my email app</a></p>
+<p>Or copy this and send it to <b>hello@funderfinch.com</b>:</p><textarea id="msg" rows="8" readonly aria-label="Your request"></textarea>
+<button class="btn alt" id="copy" type="button">Copy the message</button> <span id="copied" role="status"></span></div>
+<noscript><p>Please email hello@funderfinch.com with your organization's name, website, location and what you need funded.</p></noscript>
+<p class="note">This page doesn't store or send your answers. Nothing reaches us until you send the email. See our <a href="privacy.html">Privacy Policy</a>.</p>
+</div></section>
+<script>
+(function(){var $=function(i){return document.getElementById(i)},to='hello@funderfinch.com';
+$('f').addEventListener('submit',function(e){e.preventDefault();var v=function(i){return $(i).value.trim()};
+var s='Free 3-funder sample for '+v('org'),b='Organization: '+v('org')+'\nWebsite: '+(v('web')||'none')+'\nLocation: '+v('loc')+'\nWhat we need funded: '+v('need'),S=encodeURIComponent(s),B=encodeURIComponent(b.replace(/\r?\n/g,'\r\n'));
+$('gmail').href='https://mail.google.com/mail/?view=cm&fs=1&to='+to+'&su='+S+'&body='+B;
+$('outlook').href='https://outlook.office.com/mail/deeplink/compose?to='+to+'&subject='+S+'&body='+B;
+$('app').href='mailto:'+to+'?subject='+S+'&body='+B;
+$('msg').value=b;$('copied').textContent='';$('out').hidden=false;$('out').focus()});
+$('copy').addEventListener('click',function(){var m=$('msg'),ok=function(){$('copied').textContent='Copied'},old=function(){m.focus();m.select();$('copied').textContent=document.execCommand('copy')?'Copied':'Select the text above and copy it'};
+if(navigator.clipboard)navigator.clipboard.writeText(m.value).then(ok,old);else old()});
+})();
+</script>
+<footer><div class="wrap"><a class="logo" href="/"><img src="assets/mark.svg" alt=""><span class="wm">Funder<b>Finch</b></span></a><div><a href="mailto:hello@funderfinch.com">hello@funderfinch.com</a> · <a href="grant-research-cost.html">Grant research costs</a> · <a href="terms.html">Terms</a> · <a href="privacy.html">Privacy</a></div></div></footer>
+</body></html>

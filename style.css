@@ -21,6 +21,7 @@ nav .btn{margin:0;padding:9px 16px;font-size:14px;color:#fff}
 .btn.alt{background:transparent;color:var(--pine)}.btn.alt:hover{background:var(--white)}
 .sample{background:var(--white);border:1px solid var(--line);border-radius:16px;padding:22px 24px;box-shadow:0 12px 32px rgba(27,43,52,.08)}
 .sample .tag{font-size:12px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+.hero .sample .note{font-size:14px;margin:14px 0 0}
 .sample h3{font-size:20px;margin:6px 0 12px}
 .sample dl{display:grid;grid-template-columns:auto 1fr;gap:6px 14px;margin:0;font-size:15px}.sample dt{color:var(--muted)}.sample dd{margin:0;font-weight:500}
 .pill{display:inline-block;background:var(--gold-soft);color:#7A5B00;font-size:12px;font-weight:600;padding:2px 10px;border-radius:999px}
@@ -40,3 +41,13 @@ footer{padding:36px 0;color:var(--muted);font-size:14px}footer .wrap{display:fle
 footer .logo{font-size:17px}footer .logo img{width:24px;height:24px}
 .legal{max-width:760px}.legal h1{font-size:36px;margin-top:0}.legal p{margin:0 0 14px}
 @media(max-width:820px){.hero .wrap{grid-template-columns:1fr}.hero h1{font-size:34px}nav a:not(.btn){display:none}section{padding:56px 0}}
+.form label{display:block;font-weight:600;margin:18px 0 6px}.form label span{font-weight:400;color:var(--muted)}
+.form input,.form textarea,.out textarea{width:100%;font:inherit;color:var(--ink);background:var(--white);border:1px solid #8A959C;border-radius:10px;padding:12px 14px}
+.form input:focus,.form textarea:focus,.out textarea:focus{outline:3px solid #C9DDD1;border-color:var(--pine)}
+button.btn{font-family:inherit;cursor:pointer}
+.legal .note{margin-top:20px}
+.out{scroll-margin-top:88px;background:var(--white);border:2px solid var(--pine);border-radius:16px;padding:24px;margin-top:32px}.out:focus{outline:none}.out h2{font-size:24px}
+.article h2{font-size:25px;margin:36px 0 10px}.article li{margin:0 0 8px}
+.tablewrap{overflow-x:auto}.article table{width:100%;border-collapse:collapse;background:var(--white);font-size:16px}.article th{background:var(--sage);text-align:left}.article th,.article td{padding:12px 14px;border-bottom:1px solid var(--line);vertical-align:top}.article td:first-child{font-weight:600}
+.cta{background:var(--sage);border-radius:16px;padding:26px;margin-top:36px}.cta h2{margin-top:0}
+@media(max-width:640px){.article thead{display:none}.article table,.article tbody,.article tr,.article td{display:block}.article tr{padding:12px 14px;border-bottom:1px solid var(--line)}.article td{border:0;padding:2px 0}}
