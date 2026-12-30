@@ -1,4 +1,4 @@
-/* FunderFinch brand system: Lora (headings) + Inter (text). Pine, Goldfinch, Ink, Paper. */
+/* Good Fit Grants brand system: Lora (headings) + Inter (text). Pine, Gold, Ink, Paper. */
 :root{--ink:#1B2B34;--muted:#5A6872;--pine:#1F5C45;--pine-dark:#174A37;--sage:#E9F1EC;--gold:#F2B705;--gold-soft:#FDF3D3;--paper:#FAF8F3;--line:#E4E1D8;--white:#fff;
 --serif:"Lora",Georgia,serif;--sans:"Inter",-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif}
 *{box-sizing:border-box}html{scroll-behavior:smooth}
